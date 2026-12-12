@@ -34,3 +34,8 @@
 ### Contact
 
 [LinkedIn](https://www.linkedin.com/in/mohamed-jabrallah-41b962333) · Riyadh, Saudi Arabia
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoAJ-ML/MoAJ-ML/output/github-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/MoAJ-ML/MoAJ-ML/output/github-snake.svg">
+</picture>
